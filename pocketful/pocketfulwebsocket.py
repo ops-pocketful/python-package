@@ -1,7 +1,20 @@
 import requests
 import json
 from threading import Thread 
-from PocketfulAPI.wsclient import socket_connect, get_compact_marketdata, get_detailed_marketdata, get_snapquotedata, send_message, get_ws_connection_status, unsubscribe_update, get_order_update, get_trade_update, get_multiple_detailed_marketdata, get_multiple_compact_marketdata, get_multiple_snapquotedata
+from .wsclient import (
+    socket_connect,
+    get_compact_marketdata,
+    get_detailed_marketdata,
+    get_snapquotedata,
+    send_message,
+    get_ws_connection_status,
+    unsubscribe_update,
+    get_order_update,
+    get_trade_update,
+    get_multiple_detailed_marketdata,
+    get_multiple_compact_marketdata,
+    get_multiple_snapquotedata,
+)
 import sys
 import time
 

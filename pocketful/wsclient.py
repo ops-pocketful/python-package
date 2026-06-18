@@ -4,7 +4,13 @@ import json
 import time
 from struct import pack_into
 import ctypes, struct
-from PocketfulAPI.packetDecoder import decodeDetailedMarketData, decodeCompactMarketData, decodeSnapquoteData, decodeOrderUpdate, decodeTradeUpdate
+from .packetDecoder import (
+    decodeDetailedMarketData,
+    decodeCompactMarketData,
+    decodeSnapquoteData,
+    decodeOrderUpdate,
+    decodeTradeUpdate,
+)
 
 login_id = ""
 access_token = ""

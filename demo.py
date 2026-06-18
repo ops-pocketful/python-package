@@ -1,9 +1,9 @@
-from PocketfulAPI.pocketful import Pocketful
+from pocketful.pocketful import Pocketful
 import json
 
 
-CLIENT_ID = "client_id"
-ACCESS_TOKEN = "access_token"
+CLIENT_ID = "R1124"
+ACCESS_TOKEN = "rL6TDok36oSzAGVJehgk9TNl-LgQLnxRqA9sL3VyacE.yP6O7C1FppU_JOLPlF8u1CB-pohpIcBZ5SN-LZLUzJM"
 
 pocket = Pocketful()
 
@@ -112,30 +112,30 @@ else:
 #     json.dump(fetchBasket, f, indent=4) 
 
 
-# renameBasket=pocket.renameBasket({"basket_id":"6bc753e5-b7d1-4ebb-94ac-36c751cedfbd","name":"yash"})
+# renameBasket=pocket.renameBasket({"basket_id":"6bc753e5-b7d1-4ebb-94ac-36c751cedfbd","name":"rahul"})
 # print(renameBasket)
 
-# deleteBasket=pocket.deleteBasket({"BasketId":"6bc753e5-b7d1-4ebb-94ac-36c751cedfbd","BasketName":"yash"})
+# deleteBasket=pocket.deleteBasket({"BasketId":"6bc753e5-b7d1-4ebb-94ac-36c751cedfbd","BasketName":"rahul"})
 # print(deleteBasket)
 
-# # !! Place Buy order
-# placeOrder=pocket.placeOrder({
-#     "exchange": "NSE",
-#     "instrument_token": "14366",
-#     "client_id": "R1124",
-#     "order_type": "LIMIT",
-#     "amo": True,
-#     "price": 13,"quantity": 1,
-#     "disclosed_quantity": 0,
-#     "validity": "DAY",
-#     "product": "MIS",
-#     "order_side": "BUY",
-#     "device": "WEB",
-#     "user_order_id": 10002,
-#     "trigger_price": 0,
-#     "execution_type": "REGULAR"
-#     })
-# print(placeOrder)
+# !! Place Buy order
+placeOrder=pocket.placeOrder({
+    "exchange": "NSE",
+    "instrument_token": "14366",
+    "client_id": "R1124",
+    "order_type": "SLM",
+    "amo": True,
+    "price": 16,"quantity": 1,
+    "disclosed_quantity": 0,
+    "validity": "DAY",
+    "product": "MIS",
+    "order_side": "BUY",
+    "device": "WEB",
+    "user_order_id": 10002,
+    "trigger_price": 0,
+    "execution_type": "REGULAR"
+    })
+print(placeOrder)
 # with open("demoresponse.json", "w") as f:
 #     json.dump(placeOrder, f, indent=4)
 
@@ -146,7 +146,7 @@ else:
 
 #     "exchange": "NSE",
 #     "instrument_token": "10666",
-#     "client_id": "clintId",
+#     "client_id": "client_id",
 #     "order_type": "MARKET",
 #     "amo": False,
 #     "price": 34.8,
@@ -171,7 +171,7 @@ else:
 # # !! Condition BO  ordering
 
 # conditional_order=pocket.placeConditionalOrder( {
-#     "client_id": "clintId",
+#     "client_id": "client_id",
 #     "device": "WEB",
 #     "disclosed_quantity": 0,
 #     "exchange": "NSE",
@@ -260,9 +260,8 @@ else:
 
 # ## <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< WebSocket >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
 
-"""
-In the below example we have shown how a client can access live market feeds, you can use this live market feed for your strategies.
-"""
+# In the below example we have shown how a client can access live market feeds, you can use this live market feed for your strategies.
+
 
 # from PocketfulAPI.pocketfulwebsocket import PocketfulSocket
 # import time

@@ -1,0 +1,14 @@
+README.md
+pyproject.toml
+pocketful/__init__.py
+pocketful/packetDecoder.py
+pocketful/pocketful.py
+pocketful/pocketful_exceptions.py
+pocketful/pocketfulwebsocket.py
+pocketful/version.py
+pocketful/wsclient.py
+pocketful.egg-info/PKG-INFO
+pocketful.egg-info/SOURCES.txt
+pocketful.egg-info/dependency_links.txt
+pocketful.egg-info/requires.txt
+pocketful.egg-info/top_level.txt

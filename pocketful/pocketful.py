@@ -5,7 +5,7 @@ import requests
 from requests import get
 import re, uuid, time, datetime
 import socket
-from PocketfulAPI import pocketful_exceptions as ex
+from . import pocketful_exceptions as ex
 
 
 log=logging.getLogger(__name__)
@@ -123,7 +123,6 @@ class Pocketful(object):
         self.refresh_token = None
         self.session_expiry_hook = None
         self.privateKey = None
-        
         self.clint_secret = None
         self.loginId = None
         self.clientName = None
